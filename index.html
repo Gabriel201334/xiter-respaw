@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="XITER RESPAW">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>XITER RESPAW — iPhone</title>
+<style>
+:root{color-scheme:dark;--bg:#090b10;--panel:#141a25;--line:#2b3545;--red:#ff4056;--purple:#b18aff;--muted:#929daf;--green:#54e0a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#321722,transparent 42%),var(--bg);color:#f5f6fa;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+.app{max-width:650px;margin:auto;padding:18px 15px calc(100px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.brand{display:flex;gap:10px;align-items:center}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#ff586c,#98172f);display:grid;place-items:center;font-weight:950;box-shadow:0 0 24px #ff405644}.brand b{letter-spacing:1.3px;font-size:14px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.8px;margin-top:3px}.online{font-size:10px;color:var(--green);font-weight:800}
+.hero{padding:21px;border:1px solid #57303d;border-radius:15px;background:linear-gradient(120deg,#311923,#17131c);margin-bottom:15px}.hero small{color:#ff8290;letter-spacing:2px;font-weight:800}.hero h1{font-size:25px;margin:9px 0}.hero p{font-size:12px;color:#b4bdca;line-height:1.6;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:20px}.stat,.card{background:linear-gradient(145deg,#171e2a,#10151e);border:1px solid var(--line);border-radius:11px}.stat{padding:12px 9px}.stat small{font-size:8px;color:var(--muted)}.stat strong{display:block;font-size:14px;margin-top:6px}
+h2{font-size:12px;letter-spacing:1.4px;margin:20px 0 10px}.card{padding:15px;margin-bottom:11px}.card h3{font-size:11px;letter-spacing:1px;margin:0 0 12px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid #273140}.row:first-of-type{border-top:0}.row b{font-size:12px}.row small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.switch{appearance:none;width:42px;height:24px;border-radius:20px;background:#394456;position:relative;flex:none}.switch:before{content:"";position:absolute;width:16px;height:16px;left:4px;top:4px;background:white;border-radius:50%;transition:.2s}.switch:checked{background:#b52d43}.switch:checked:before{transform:translateX(18px)}
+.range{width:100%;accent-color:var(--red);margin:12px 0}.rangehead{display:flex;justify-content:space-between;font-size:11px}.value{color:#ff8190;font-weight:800}
+button,.select{font:inherit}.btn{width:100%;padding:13px;border:0;border-radius:9px;background:linear-gradient(120deg,#f44359,#a51d36);color:white;font-weight:900;font-size:10px;letter-spacing:1px;margin-top:9px}.btn.alt{background:#202938;border:1px solid var(--line)}.badge{color:var(--purple);font-size:8px;border:1px solid #665080;padding:4px 7px;border-radius:5px}
+.page{display:none}.page.active{display:block}.arena{height:230px;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px),radial-gradient(circle,#26364a,#101722);background-size:28px 28px}.fov{position:absolute;width:120px;height:120px;left:50%;top:50%;transform:translate(-50%,-50%);border:1px dashed #ff7088;border-radius:50%;pointer-events:none}.target{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:42px;height:42px;border:2px solid var(--red);border-radius:50%;background:#ff405622;box-shadow:0 0 18px #ff405566;display:grid;place-items:center}.target:after{content:"";width:12px;height:12px;border-radius:50%;background:var(--red)}
+.notice{background:#151d28;border:1px solid var(--line);border-radius:9px;padding:12px;color:var(--muted);font-size:10px;line-height:1.6;margin-top:15px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-around;padding:9px 2px calc(9px + env(safe-area-inset-bottom));background:#0b0e14ed;backdrop-filter:blur(15px);border-top:1px solid var(--line)}nav button{border:0;background:none;color:#929daf;font-size:9px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:2px}nav button span{font-size:18px}nav button.active{color:var(--red)}
+#installHelp{display:none}.install-step{padding:12px;border:1px solid var(--line);border-radius:9px;margin-top:8px;font-size:11px;color:#c4ccda}
+footer{text-align:center;color:#687386;font-size:9px;padding:20px}
+@media(min-width:700px){.app{border-left:1px solid var(--line);border-right:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><div class="logo">XR</div><div><b>XITER RESPAW</b><small>IPHONE PWA EDITION</small></div></div><div class="online">● LOCAL</div></header>
+<section class="hero"><small>FREE FIRE • EXPERIMENTAL LAB</small><h1>DOMINE SEU ESTILO.</h1><p>Painel independente para personalização, treino e demonstrações de IA em ambiente simulado.</p></section>
+<div class="stats"><div class="stat"><small>EDIÇÃO</small><strong>iPHONE</strong></div><div class="stat"><small>VERSÃO</small><strong>1.2.0</strong></div><div class="stat"><small>STATUS</small><strong style="color:var(--green)">PRONTO</strong></div></div>
+
+<section class="page active" id="home">
+<h2>PERFIL E SENSIBILIDADE</h2>
+<div class="card"><h3>PERSONALIZAÇÃO</h3><div class="row"><div><b>Modo competitivo</b><small>Preferência visual</small></div><input class="switch" type="checkbox" checked></div><div class="row"><div><b>Interface compacta</b><small>Reduz elementos do painel</small></div><input class="switch" type="checkbox"></div></div>
+<div class="card"><h3>SENSIBILIDADE DE TREINO</h3>
+<div class="rangehead"><b>Geral</b><span class="value" id="v1">95</span></div><input class="range" type="range" min="0" max="200" value="95" oninput="v1.textContent=this.value">
+<div class="rangehead"><b>Ponto vermelho</b><span class="value" id="v2">90</span></div><input class="range" type="range" min="0" max="200" value="90" oninput="v2.textContent=this.value">
+<div class="rangehead"><b>Mira 2x</b><span class="value" id="v3">85</span></div><input class="range" type="range" min="0" max="200" value="85" oninput="v3.textContent=this.value"></div>
+</section>
+
+<section class="page" id="lab">
+<h2>IA LAB / MÓDULOS EXPERIMENTAIS</h2>
+<div class="card"><h3>SIMULADORES <span class="badge">SANDBOX</span></h3>
+<div class="row"><div><b>Full Capa</b><small>Exercício fictício de precisão</small></div><input class="switch" type="checkbox"></div>
+<div class="row"><div><b>Aim Assist IA</b><small>Assistência demonstrativa em alvo local</small></div><input class="switch" type="checkbox"></div>
+<div class="row"><div><b>ESP</b><small>Marcadores de alvos fictícios</small></div><input class="switch" type="checkbox"></div>
+<div class="row"><div><b>No Recoil</b><small>Visualização de estabilidade</small></div><input class="switch" type="checkbox"></div>
+<div class="row"><div><b>Head Tracking</b><small>Rastreamento simulado</small></div><input class="switch" type="checkbox"></div></div>
+<div class="card"><h3>PARÂMETROS DE SIMULAÇÃO</h3>
+<div class="rangehead"><b>Intensidade</b><span class="value" id="intensityValue">35%</span></div><input class="range" type="range" min="0" max="100" value="35" oninput="intensityValue.textContent=this.value+'%'">
+<div class="rangehead"><b>Campo FOV</b><span class="value" id="fovValue">45°</span></div><input class="range" id="fovInput" type="range" min="10" max="120" value="45" oninput="fovValue.textContent=this.value+'°';updateFov(this.value)">
+<div class="row"><div><b>Exibir FOV</b><small>Área de referência do simulador</small></div><input id="fovToggle" class="switch" type="checkbox" checked></div></div>
+<div class="card"><h3>CAMPO DE TREINO</h3><p style="font-size:10px;color:var(--muted)">Toque no alvo fictício para marcar um acerto.</p><div class="arena"><div class="fov" id="fovRing"></div><button class="target" id="target" aria-label="Alvo de treino"></button></div><div class="rangehead" style="margin-top:12px"><b>Acertos</b><span class="value" id="hits">0</span></div><button class="btn" onclick="newTarget()">NOVO ALVO</button><button class="btn alt" onclick="resetHits()">ZERAR PONTUAÇÃO</button></div>
+</section>
+
+<section class="page" id="security"><h2>ANTI-CHEAT / IA DEFENSIVA</h2><div class="card"><h3>INDICADORES CONCEITUAIS</h3>
+<div class="row"><div><b>Análise de padrão de mira</b><small>Indicador para dados sintéticos</small></div><span class="badge">DEMO</span></div>
+<div class="row"><div><b>Integridade do cliente</b><small>Checklist conceitual</small></div><span class="badge">LOCAL</span></div>
+<div class="row"><div><b>Comportamento anômalo</b><small>Exemplo de análise de telemetria</small></div><span class="badge">LAB</span></div></div></section>
+
+<section class="page" id="settings"><h2>APLICATIVO</h2><div class="card"><h3>INSTALAÇÃO E DADOS</h3><p style="font-size:11px;color:var(--muted);line-height:1.6">No iPhone, abra este site no Safari, toque em Compartilhar e escolha “Adicionar à Tela de Início”. O app web pode funcionar offline depois de carregado e instalado.</p><button class="btn" id="installBtn">COMO INSTALAR NO IPHONE</button><div id="installHelp"><div class="install-step">1. Abra este endereço no Safari.</div><div class="install-step">2. Toque no botão Compartilhar.</div><div class="install-step">3. Escolha “Adicionar à Tela de Início”.</div><div class="install-step">4. Confirme em “Adicionar”.</div></div><button class="btn alt" onclick="saveSettings()">SALVAR PREFERÊNCIAS</button></div></section>
+
+<div class="notice"><b>Nota de segurança:</b> este PWA é um painel independente. Full Capa, Aim Assist, ESP, No Recoil e Head Tracking são apenas demonstrações locais. O app não se conecta ao Free Fire, não altera partidas, não injeta código e não automatiza a mira.</div>
+<footer>XITER RESPAW © 2026 • PWA 1.2.0</footer>
+</div>
+<nav>
+<button class="active" data-tab="home"><span>▦</span>INÍCIO</button>
+<button data-tab="lab"><span>⌁</span>IA LAB</button>
+<button data-tab="security"><span>♢</span>ANTI-CHEAT</button>
+<button data-tab="settings"><span>⚙</span>APP</button>
+</nav>
+<script>
+const tabs=document.querySelectorAll('[data-tab]'),pages=document.querySelectorAll('.page');
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('active'));pages.forEach(x=>x.classList.remove('active'));t.classList.add('active');document.getElementById(t.dataset.tab).classList.add('active');scrollTo({top:0,behavior:'smooth'});}));
+let score=0;const target=document.getElementById('target');
+function newTarget(){target.style.left=(12+Math.random()*76)+'%';target.style.top=(15+Math.random()*70)+'%'}
+target.addEventListener('click',()=>{score++;document.getElementById('hits').textContent=score;newTarget()});
+function resetHits(){score=0;document.getElementById('hits').textContent='0';newTarget()}
+function updateFov(v){let n=Math.max(35,Math.min(190,Number(v)*1.5));let f=document.getElementById('fovRing');f.style.width=n+'px';f.style.height=n+'px'}
+document.getElementById('fovToggle').addEventListener('change',e=>document.getElementById('fovRing').style.display=e.target.checked?'block':'none');
+document.getElementById('installBtn').addEventListener('click',()=>{let x=document.getElementById('installHelp');x.style.display=x.style.display==='block'?'none':'block'});
+function saveSettings(){let data={switches:[...document.querySelectorAll('.switch')].map(x=>x.checked),ranges:[...document.querySelectorAll('.range')].map(x=>x.value)};try{localStorage.setItem('xr-pwa-settings',JSON.stringify(data));alert('Preferências salvas neste dispositivo.')}catch(e){alert('Armazenamento indisponível neste navegador.')}}
+newTarget();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>

@@ -1,0 +1,18 @@
+XITER RESPAW — PWA iPhone Edition 1.2.0
+
+CONTEÚDO
+- index.html: interface responsiva.
+- manifest.webmanifest: metadados do app instalável.
+- sw.js: cache offline básico.
+- icons/: ícones da tela inicial.
+
+INSTALAÇÃO NO IPHONE
+1. Hospede a pasta em um endereço HTTPS (um PWA precisa de HTTPS, exceto localhost).
+2. Abra o endereço no Safari.
+3. Toque em Compartilhar > Adicionar à Tela de Início.
+4. Confirme em Adicionar.
+
+IMPORTANTE
+Um arquivo ZIP ou HTML aberto localmente não instala automaticamente um PWA. Para instalação como app web, publique estes arquivos em um host HTTPS.
+O PWA não instala nem altera o perfil DNS. O perfil DNS é separado e opcional.
+Os módulos de assistência de mira, Full Capa, ESP, No Recoil e Head Tracking são apenas simulações locais e não interagem com o Free Fire.
